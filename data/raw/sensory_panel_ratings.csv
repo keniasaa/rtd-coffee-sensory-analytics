@@ -1,0 +1,577 @@
+panelist_id,product_code,product_label,product_role,attribute,score
+P01,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,5.3
+P01,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,7.5
+P01,KRT,Kopi Rakata Original,Market benchmark,bitterness,8.2
+P01,KRT,Kopi Rakata Original,Market benchmark,astringency,5.6
+P01,KRT,Kopi Rakata Original,Market benchmark,sweetness,4.3
+P01,KRT,Kopi Rakata Original,Market benchmark,acidity,5.8
+P01,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.3
+P01,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,4.5
+P02,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,6.5
+P02,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,7.4
+P02,KRT,Kopi Rakata Original,Market benchmark,bitterness,9.0
+P02,KRT,Kopi Rakata Original,Market benchmark,astringency,7.1
+P02,KRT,Kopi Rakata Original,Market benchmark,sweetness,4.6
+P02,KRT,Kopi Rakata Original,Market benchmark,acidity,4.6
+P02,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.5
+P02,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,4.9
+P03,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,5.9
+P03,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,6.2
+P03,KRT,Kopi Rakata Original,Market benchmark,bitterness,8.2
+P03,KRT,Kopi Rakata Original,Market benchmark,astringency,6.6
+P03,KRT,Kopi Rakata Original,Market benchmark,sweetness,5.8
+P03,KRT,Kopi Rakata Original,Market benchmark,acidity,6.1
+P03,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.5
+P03,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,3.7
+P04,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,7.8
+P04,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,8.1
+P04,KRT,Kopi Rakata Original,Market benchmark,bitterness,7.2
+P04,KRT,Kopi Rakata Original,Market benchmark,astringency,6.8
+P04,KRT,Kopi Rakata Original,Market benchmark,sweetness,6.3
+P04,KRT,Kopi Rakata Original,Market benchmark,acidity,4.9
+P04,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.2
+P04,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,5.6
+P05,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,6.7
+P05,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,6.5
+P05,KRT,Kopi Rakata Original,Market benchmark,bitterness,6.8
+P05,KRT,Kopi Rakata Original,Market benchmark,astringency,6.7
+P05,KRT,Kopi Rakata Original,Market benchmark,sweetness,5.1
+P05,KRT,Kopi Rakata Original,Market benchmark,acidity,4.0
+P05,KRT,Kopi Rakata Original,Market benchmark,smoothness,2.7
+P05,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,3.4
+P06,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,6.1
+P06,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,7.6
+P06,KRT,Kopi Rakata Original,Market benchmark,bitterness,7.4
+P06,KRT,Kopi Rakata Original,Market benchmark,astringency,6.4
+P06,KRT,Kopi Rakata Original,Market benchmark,sweetness,5.6
+P06,KRT,Kopi Rakata Original,Market benchmark,acidity,3.6
+P06,KRT,Kopi Rakata Original,Market benchmark,smoothness,2.6
+P06,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,4.2
+P07,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,5.0
+P07,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,6.7
+P07,KRT,Kopi Rakata Original,Market benchmark,bitterness,7.2
+P07,KRT,Kopi Rakata Original,Market benchmark,astringency,5.9
+P07,KRT,Kopi Rakata Original,Market benchmark,sweetness,4.9
+P07,KRT,Kopi Rakata Original,Market benchmark,acidity,4.5
+P07,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.3
+P07,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,4.5
+P08,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,5.6
+P08,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,7.1
+P08,KRT,Kopi Rakata Original,Market benchmark,bitterness,8.1
+P08,KRT,Kopi Rakata Original,Market benchmark,astringency,5.8
+P08,KRT,Kopi Rakata Original,Market benchmark,sweetness,4.8
+P08,KRT,Kopi Rakata Original,Market benchmark,acidity,5.5
+P08,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.1
+P08,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,4.1
+P09,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,6.3
+P09,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,8.5
+P09,KRT,Kopi Rakata Original,Market benchmark,bitterness,8.4
+P09,KRT,Kopi Rakata Original,Market benchmark,astringency,7.2
+P09,KRT,Kopi Rakata Original,Market benchmark,sweetness,4.9
+P09,KRT,Kopi Rakata Original,Market benchmark,acidity,5.8
+P09,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.7
+P09,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,5.0
+P10,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,6.8
+P10,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,7.4
+P10,KRT,Kopi Rakata Original,Market benchmark,bitterness,8.6
+P10,KRT,Kopi Rakata Original,Market benchmark,astringency,6.6
+P10,KRT,Kopi Rakata Original,Market benchmark,sweetness,4.8
+P10,KRT,Kopi Rakata Original,Market benchmark,acidity,3.8
+P10,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.0
+P10,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,3.5
+P11,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,5.5
+P11,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,8.6
+P11,KRT,Kopi Rakata Original,Market benchmark,bitterness,8.4
+P11,KRT,Kopi Rakata Original,Market benchmark,astringency,6.4
+P11,KRT,Kopi Rakata Original,Market benchmark,sweetness,5.3
+P11,KRT,Kopi Rakata Original,Market benchmark,acidity,3.7
+P11,KRT,Kopi Rakata Original,Market benchmark,smoothness,2.6
+P11,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,4.8
+P12,KRT,Kopi Rakata Original,Market benchmark,coffee_aroma,6.8
+P12,KRT,Kopi Rakata Original,Market benchmark,coffee_taste,7.5
+P12,KRT,Kopi Rakata Original,Market benchmark,bitterness,7.9
+P12,KRT,Kopi Rakata Original,Market benchmark,astringency,6.7
+P12,KRT,Kopi Rakata Original,Market benchmark,sweetness,6.0
+P12,KRT,Kopi Rakata Original,Market benchmark,acidity,3.8
+P12,KRT,Kopi Rakata Original,Market benchmark,smoothness,3.4
+P12,KRT,Kopi Rakata Original,Market benchmark,overall_aftertaste,5.3
+P01,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,6.5
+P01,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,8.0
+P01,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,4.6
+P01,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.3
+P01,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.7
+P01,NDB,Nordbrew Cold Brew,Market benchmark,acidity,3.4
+P01,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,7.7
+P01,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.7
+P02,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.4
+P02,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,7.5
+P02,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,3.7
+P02,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.9
+P02,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,6.0
+P02,NDB,Nordbrew Cold Brew,Market benchmark,acidity,2.7
+P02,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,7.6
+P02,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.6
+P03,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.4
+P03,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,7.6
+P03,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,4.1
+P03,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.5
+P03,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,4.4
+P03,NDB,Nordbrew Cold Brew,Market benchmark,acidity,2.2
+P03,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,6.3
+P03,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,3.6
+P04,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,5.4
+P04,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,7.4
+P04,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,3.9
+P04,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.1
+P04,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.3
+P04,NDB,Nordbrew Cold Brew,Market benchmark,acidity,3.8
+P04,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,6.4
+P04,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.5
+P05,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.6
+P05,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,8.8
+P05,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,3.6
+P05,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.6
+P05,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,6.1
+P05,NDB,Nordbrew Cold Brew,Market benchmark,acidity,4.0
+P05,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,8.3
+P05,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.3
+P06,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,6.2
+P06,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,8.2
+P06,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,3.2
+P06,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.5
+P06,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.7
+P06,NDB,Nordbrew Cold Brew,Market benchmark,acidity,5.2
+P06,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,7.0
+P06,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,3.2
+P07,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,6.4
+P07,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,7.9
+P07,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,5.3
+P07,NDB,Nordbrew Cold Brew,Market benchmark,astringency,3.0
+P07,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,6.1
+P07,NDB,Nordbrew Cold Brew,Market benchmark,acidity,5.9
+P07,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,8.6
+P07,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.9
+P08,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,8.0
+P08,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,8.7
+P08,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,4.4
+P08,NDB,Nordbrew Cold Brew,Market benchmark,astringency,3.4
+P08,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.3
+P08,NDB,Nordbrew Cold Brew,Market benchmark,acidity,3.9
+P08,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,8.6
+P08,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.6
+P09,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.9
+P09,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,6.5
+P09,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,3.2
+P09,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.3
+P09,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.0
+P09,NDB,Nordbrew Cold Brew,Market benchmark,acidity,1.4
+P09,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,7.2
+P09,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.3
+P10,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.2
+P10,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,9.1
+P10,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,2.8
+P10,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.5
+P10,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.9
+P10,NDB,Nordbrew Cold Brew,Market benchmark,acidity,3.8
+P10,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,7.2
+P10,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,3.8
+P11,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.6
+P11,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,9.1
+P11,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,4.4
+P11,NDB,Nordbrew Cold Brew,Market benchmark,astringency,3.7
+P11,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,6.2
+P11,NDB,Nordbrew Cold Brew,Market benchmark,acidity,5.2
+P11,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,8.1
+P11,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.5
+P12,NDB,Nordbrew Cold Brew,Market benchmark,coffee_aroma,7.1
+P12,NDB,Nordbrew Cold Brew,Market benchmark,coffee_taste,7.9
+P12,NDB,Nordbrew Cold Brew,Market benchmark,bitterness,4.3
+P12,NDB,Nordbrew Cold Brew,Market benchmark,astringency,2.7
+P12,NDB,Nordbrew Cold Brew,Market benchmark,sweetness,5.5
+P12,NDB,Nordbrew Cold Brew,Market benchmark,acidity,3.6
+P12,NDB,Nordbrew Cold Brew,Market benchmark,smoothness,7.7
+P12,NDB,Nordbrew Cold Brew,Market benchmark,overall_aftertaste,4.4
+P01,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,8.0
+P01,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,7.1
+P01,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.2
+P01,SGK,Sanggar Kopi Susu,Market benchmark,astringency,4.5
+P01,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.8
+P01,SGK,Sanggar Kopi Susu,Market benchmark,acidity,5.2
+P01,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,5.7
+P01,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,5.7
+P02,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,7.2
+P02,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,7.7
+P02,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.0
+P02,SGK,Sanggar Kopi Susu,Market benchmark,astringency,5.2
+P02,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,5.8
+P02,SGK,Sanggar Kopi Susu,Market benchmark,acidity,6.1
+P02,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,6.4
+P02,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,5.5
+P03,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,7.1
+P03,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,7.2
+P03,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.1
+P03,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.6
+P03,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.6
+P03,SGK,Sanggar Kopi Susu,Market benchmark,acidity,3.8
+P03,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,6.0
+P03,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,4.9
+P04,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,6.8
+P04,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,7.5
+P04,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,4.8
+P04,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.9
+P04,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.3
+P04,SGK,Sanggar Kopi Susu,Market benchmark,acidity,5.1
+P04,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,4.2
+P04,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,4.1
+P05,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,6.9
+P05,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,6.8
+P05,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.1
+P05,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.7
+P05,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.4
+P05,SGK,Sanggar Kopi Susu,Market benchmark,acidity,4.8
+P05,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,4.4
+P05,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,4.0
+P06,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,7.4
+P06,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,6.8
+P06,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,4.6
+P06,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.1
+P06,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.8
+P06,SGK,Sanggar Kopi Susu,Market benchmark,acidity,2.0
+P06,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,4.5
+P06,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,5.0
+P07,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,6.9
+P07,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,6.6
+P07,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.7
+P07,SGK,Sanggar Kopi Susu,Market benchmark,astringency,4.4
+P07,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.0
+P07,SGK,Sanggar Kopi Susu,Market benchmark,acidity,5.5
+P07,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,5.2
+P07,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,5.1
+P08,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,7.0
+P08,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,6.6
+P08,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,6.6
+P08,SGK,Sanggar Kopi Susu,Market benchmark,astringency,5.1
+P08,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,5.3
+P08,SGK,Sanggar Kopi Susu,Market benchmark,acidity,6.1
+P08,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,6.0
+P08,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,5.6
+P09,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,6.8
+P09,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,6.9
+P09,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.1
+P09,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.7
+P09,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,5.0
+P09,SGK,Sanggar Kopi Susu,Market benchmark,acidity,4.8
+P09,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,6.2
+P09,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,4.4
+P10,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,8.2
+P10,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,8.4
+P10,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.9
+P10,SGK,Sanggar Kopi Susu,Market benchmark,astringency,4.7
+P10,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,5.5
+P10,SGK,Sanggar Kopi Susu,Market benchmark,acidity,5.6
+P10,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,6.4
+P10,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,5.8
+P11,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,7.3
+P11,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,7.1
+P11,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.1
+P11,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.6
+P11,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.6
+P11,SGK,Sanggar Kopi Susu,Market benchmark,acidity,4.7
+P11,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,5.7
+P11,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,4.8
+P12,SGK,Sanggar Kopi Susu,Market benchmark,coffee_aroma,6.9
+P12,SGK,Sanggar Kopi Susu,Market benchmark,coffee_taste,6.6
+P12,SGK,Sanggar Kopi Susu,Market benchmark,bitterness,5.4
+P12,SGK,Sanggar Kopi Susu,Market benchmark,astringency,3.8
+P12,SGK,Sanggar Kopi Susu,Market benchmark,sweetness,4.5
+P12,SGK,Sanggar Kopi Susu,Market benchmark,acidity,6.0
+P12,SGK,Sanggar Kopi Susu,Market benchmark,smoothness,4.7
+P12,SGK,Sanggar Kopi Susu,Market benchmark,overall_aftertaste,4.8
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.8
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,5.1
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.1
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,3.3
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,7.3
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.4
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,3.2
+P01,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.5
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.5
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.2
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,4.8
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,6.3
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,7.1
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,3.9
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,5.4
+P02,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,9.8
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.6
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.2
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.4
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,5.2
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.3
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.1
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.3
+P03,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.4
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.9
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,3.9
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.8
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,5.6
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,7.5
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.3
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.4
+P04,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.2
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,4.7
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,3.8
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.5
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,5.7
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.8
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,6.3
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,5.1
+P05,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,9.4
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,4.2
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.4
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.5
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,4.7
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.9
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,6.3
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,3.9
+P06,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.2
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.2
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.5
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.5
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,5.0
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.0
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.6
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.8
+P07,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.4
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,4.9
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,3.7
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.9
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,4.0
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,5.6
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,6.1
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.8
+P08,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,7.3
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,6.2
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.2
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.3
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,5.2
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.9
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.1
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.2
+P09,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,9.3
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.7
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,3.8
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.0
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,3.5
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.3
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.0
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.1
+P10,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.8
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,5.3
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.2
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.0
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,4.1
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,5.6
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,4.5
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,3.1
+P11,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.2
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_aroma,6.0
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,coffee_taste,4.0
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,bitterness,5.6
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,astringency,4.0
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,sweetness,6.9
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,acidity,5.4
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,smoothness,4.3
+P12,V5X1,Vanilla Oat Cold Brew (V5X1),Client prototype,overall_aftertaste,8.5
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,7.1
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,6.4
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.4
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.9
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.2
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,2.6
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,7.0
+P01,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,4.1
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.5
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,4.3
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.3
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.8
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,5.8
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,2.5
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,6.5
+P02,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,4.2
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.6
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.0
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.2
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,2.6
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,5.6
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,5.3
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,6.7
+P03,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,4.3
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,7.5
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.9
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.9
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.9
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.0
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,4.9
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,7.6
+P04,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,5.0
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.3
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.6
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.7
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.4
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,5.8
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,4.8
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,6.6
+P05,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,5.3
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.1
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.2
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,3.6
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,2.0
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,5.2
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,2.3
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,5.1
+P06,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,3.5
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.3
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.0
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.4
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.4
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.2
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,5.1
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,6.3
+P07,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,4.6
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.3
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.9
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.4
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,5.2
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.8
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,4.2
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,7.0
+P08,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,5.0
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,7.1
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.6
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.4
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.6
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.4
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,4.4
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,6.5
+P09,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,4.5
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.8
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.9
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,5.6
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,4.1
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,7.9
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,6.3
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,7.7
+P10,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,5.3
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.7
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.0
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,4.7
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,3.6
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.6
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,3.2
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,7.2
+P11,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,3.6
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_aroma,6.7
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,coffee_taste,5.9
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,bitterness,5.1
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,astringency,4.6
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,sweetness,6.4
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,acidity,4.8
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,smoothness,6.8
+P12,M3D9,Arabica Sweet Blend (M3D9),Client prototype,overall_aftertaste,4.1
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,7.8
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,8.4
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,6.2
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,1.7
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.7
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.9
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.2
+P01,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,4.2
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,8.6
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,9.0
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,5.1
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.5
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.6
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.0
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.7
+P02,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,5.4
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,8.5
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,7.5
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,6.5
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.5
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,4.9
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.6
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.0
+P03,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,5.5
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,7.7
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,8.4
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,6.5
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.4
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.3
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,3.2
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.3
+P04,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,6.0
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,8.9
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,8.6
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,6.0
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,1.3
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,6.0
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,5.7
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,6.9
+P05,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,5.6
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,8.8
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,7.6
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,4.2
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.1
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.1
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,2.9
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,6.9
+P06,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,5.7
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,6.7
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,7.5
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,5.8
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,1.8
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.9
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.1
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.0
+P07,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,3.5
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,7.1
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,7.1
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,5.0
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.7
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.0
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.9
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.2
+P08,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,4.9
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,8.6
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,8.7
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,5.2
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,1.9
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,6.2
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.6
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.1
+P09,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,4.3
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,7.4
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,8.7
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,4.8
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.4
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.7
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,3.6
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.1
+P10,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,4.3
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,8.0
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,9.4
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,5.7
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,2.1
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.6
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,5.3
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.0
+P11,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,6.2
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_aroma,7.9
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,coffee_taste,9.0
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,bitterness,5.7
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,astringency,3.0
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,sweetness,5.5
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,acidity,4.5
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,smoothness,7.2
+P12,K7B2,Single Origin Gayo (K7B2),Client prototype,overall_aftertaste,4.9

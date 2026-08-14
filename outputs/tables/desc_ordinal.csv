@@ -1,0 +1,6 @@
+variable,mode,median,q1,q3,iqr_in_steps,n_categories
+age_group,18-24,25-34,18-24,35-44,2.0,4
+purchase_frequency,Weekly,Weekly,Monthly,Weekly,1.75,4
+taste_liking,4,4.0,3.0,5.0,2.0,5
+aroma_liking,4,4.0,3.0,4.75,1.75,5
+repurchase_intent,3,4.0,3.0,5.0,2.0,5

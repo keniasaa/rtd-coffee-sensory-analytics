@@ -1,0 +1,4 @@
+component,eigenvalue,explained_variance,cumulative
+PC1,1.9972,0.6657,0.6657
+PC2,0.6528,0.2176,0.8833
+PC3,0.3501,0.1167,1.0

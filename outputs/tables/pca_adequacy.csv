@@ -1,0 +1,9 @@
+check,value,rule_of_thumb,verdict
+n : p ratio,30:3 (10.0:1),>= 5:1,OK
+Bartlett chi-square,21.31 (df=3),p < 0.05,OK
+Bartlett p-value,9.08e-05,p < 0.05,OK
+KMO overall,0.623,>= 0.60,OK
+MSA taste_liking,0.659,>= 0.50,OK
+MSA aroma_liking,0.583,>= 0.50,OK
+MSA repurchase_intent,0.653,>= 0.50,OK
+Cronbach alpha,0.743,>= 0.70,OK
